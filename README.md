@@ -352,6 +352,7 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
 - [Graphviz Cloud](https://marketplace.atlassian.com/plugins/com.addteq.graphviz/cloud/overview) - Create and render Graphviz diagrams for Confluence Cloud *Addteq*
 - [Digraph Macro](https://bobswift.atlassian.net/wiki/spaces/GVIZ/pages/30703811/Digraph+Macro) - The Digraph Macro creates directed graphs using the Graphviz language. *Bob Swift*
 - [GraphViz/PlantUML](https://avono-support.atlassian.net/wiki/spaces/PUML/overview) - Adding PlantUML Diagram in Confluence-Wiki with DOT-Language *Michael Griffel*
+- [UML, PlantUML & Graphviz Diagrams for Confluence](https://marketplace.atlassian.com/apps/2626670812/uml-plantuml-graphviz-diagrams-for-confluence?hosting=cloud&tab=overview) - Confluence Cloud app for DOT graphs and PlantUML diagrams as code, with live preview and rendering in the browser. Commercial, free for up to 10 users. *PuzariCloud*
 
 #### Wiki/Blog 
 - [MediaWiki-1](http://search.cpan.org/~tels/mediawiki-graph/) - Extension *Tels*.
