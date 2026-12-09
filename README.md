@@ -384,6 +384,7 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
 - [EMF To Graphviz](https://sourceforge.net/projects/emf2gv/) - Eclipse plugin that helps to transform an EMF model into a diagram using Graphviz. 
 - [graphstk](https://github.com/dgnorton/graphstk) - Generate graphviz from golang stack trace.
 - [lsofgraph](https://github.com/zevv/lsofgraph) - A small utility to convert Unix lsof output to a graph showing FIFO and UNIX interprocess communication by *Ico Doornekamp*.
+- [Graph Modeler](https://graphmodeler.com/) - Desktop app for Windows, macOS and Linux that builds diagrams and knowledge graphs from rows typed in a grid or from spreadsheet, CSV and database files. *Jeff Long*.
 
 #### AI and Language Tools 
 - [txt2graph](http://andreas-romeyke.de/txt2graph/txt2graph.html) - visualize the structure and dependencies of a text read from stdin and generates a dot-File for graphviz to stdout *Andreas Romeyke* 
