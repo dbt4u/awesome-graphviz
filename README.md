@@ -80,17 +80,13 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
 - [Wikipedia-DOT](https://en.wikipedia.org/wiki/DOT_(graph_description_language)) -  Great starter into the DOT / GV Language.
 - [Wish List](https://graphviz.org/_pages/doc/todo.html) - Graphviz Wish List
 - Translations
-  - [Romanian](http://science.webhostinggeeks.com/graphviz-about-rm) 
-  - [Russian](http://www.portablecomponentsforall.com/edu/graphviz-about-ru/) 
-  - [Serbo-Croatian](http://science.webhostinggeeks.com/graficka-vizualizacija)
-  - [Ukrainian](http://www.passadrugtestingforall.com/edu/graphviz-about-uk/)
   - [Portuguese](https://www.homeyou.com/~edu/graphviz)
 
 #### Entities
 - [Syntax](https://graphviz.org/_pages/doc/info/lang.html) - The DOT Language.
 - [Node](https://graphviz.org/_pages/doc/info/shapes.html) - A node is the primary 1st class element in a graph.
 - [Edge](https://graphviz.org/_pages/doc/info/arrows.html) - An edge connect two nodes.
-- [Graph](http://graphs.grevian.org/example) - GraphViz Pocket Reference.
+- [Graph](https://graphs.grevian.org/example) - GraphViz Pocket Reference.
 - [Cluster](https://graphviz.org/_pages/Gallery/directed/cluster.html) - Devides the graph.
 - [Subgraph](https://stackoverflow.com/questions/2012036/graphviz-how-to-connect-subgraphs) - How to connect subgraphs.
 
@@ -103,7 +99,7 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
 - [Command-line Invocation](https://graphviz.org/_pages/doc/info/command.html) - All Graphviz programs have a similar invocation.
 - [circo](https://linux.die.net/man/1/circo) - draws graphs using a circular layout.
 - [dot](https://graphviz.org/_pages/pdf/dot.1.pdf) - draws directed graphs.
-- [dotguide](http://www.graphviz.org/pdf/dotguide.pdf) - Drawing graphs with dot
+- [dotguide](https://www.graphviz.org/pdf/dotguide.pdf) - Drawing graphs with dot
 - [fdp](https://linux.die.net/man/1/fdp) - draws undirected graphs using a 'spring' model
 - [neato](https://graphviz.org/_pages/pdf/neatoguide.pdf) - draws undirected graphs using 'spring' models.
 - [osage](https://graphviz.org/_pages/pdf/osage.1.pdf) - filter for drawing clustered graphs.
@@ -125,7 +121,7 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
   - [bcomps](https://www.mankier.com/1/bcomps) - Biconnected components filter for graphs, see also [pdf](https://graphviz.org/_pages/pdf/bcomps.1.pdf).
   - [cluster](https://www.mankier.com/1/cluster) - Find clusters in a graph and augment the graph with this information, see also [pdf](https://graphviz.org/_pages/pdf/cluster.1.pdf).
   - [ccomps](https://www.mankier.com/1/ccomps) - Connected components filter for graphs, see also [pdf](https://graphviz.org/_pages/pdf/ccomps.1.pdf).
-  - [diffimg](https://www.mankier.com/1/diffimg) - Calculates intersection between two images, see also [pdf](https://graphviz.org/_pages/pdf/diffimg.1.pdf).
+  - [diffimg](https://graphviz.org/_pages/pdf/diffimg.1.pdf) - Calculates intersection between two images (pdf).
   - [dijkstra](https://www.mankier.com/1/dijkstra) - Single-source distance filter, see also [pdf](https://graphviz.org/_pages/pdf/dijkstra.1.pdf).
   - [edgepaint](https://www.mankier.com/1/edgepaint) - Edge coloring to disambiguate crossing edges, see also [pdf](https://graphviz.org/_pages/pdf/edgepaint.1.pdf).
   - [gc](https://www.mankier.com/1/gc) - Count graph components, see also [pdf](https://graphviz.org/_pages/pdf/gc.1.pdf).
@@ -175,7 +171,7 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
 
 
 ### Social Media
-- [@graphviz](https://twitter.com/Graphviz) - Official Twitter Account
+- [@graphviz](https://x.com/Graphviz) - Official Twitter Account
 - [reddit](https://www.reddit.com/r/graphviz/) - Subreddit for graphviz
 - [StackOverflow](https://stackoverflow.com/questions/tagged/graphviz) - Questions tagged with [graphviz]
 - [issues](https://gitlab.com/graphviz/graphviz/issues) - Issues on Gitlab
@@ -191,7 +187,7 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
 - [Graph Drawing by Stress Majorization](https://graphviz.org/_pages/Documentation/GKN04.pdf) - improved algorithm for neato ([cite](https://link.springer.com/chapter/10.1007%2F978-3-540-31843-9_25))  
 - [Topological Fisheye Views for Visualizing Large Graphs](https://graphviz.org/_pages/Documentation/GKN04a.pdf) - topological-based distorted views for large graphs  
 - [A method for drawing directed graphs](https://graphviz.org/_pages/Documentation/TSE93.pdf) - dot's algorithm (1993) ([cite](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.3.8982))  
-- [Efficient and high quality force-directed graph drawing](http://yifanhu.net/PUB/graph_draw.pdf) - sfdp's algorithm (2005)  
+- [Efficient and high quality force-directed graph drawing](https://yifanhu.net/PUB/graph_draw.pdf) - sfdp's algorithm (2005)  
 - [Improved Circular Layouts](https://graphviz.org/_pages/Documentation/GK06.pdf) - crossing reduction and edge bundling for circular layouts ([cite](https://link.springer.com/chapter/10.1007%2F978-3-540-70904-6_37))  
 - [Efficient and High Quality Force-Directed Graph Drawing](https://graphviz.org/_pages/Documentation/Hu05.pdf) - the multiscale algorithm used in sfdp.  
 - [Implementing a General-Purpose Edge Router](https://graphviz.org/_pages/Documentation/DGKN97.pdf) - edge routing in Graphviz ([cite](https://link.springer.com/chapter/10.1007%2F3-540-63938-1_68))  
@@ -204,20 +200,20 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
 #### Graph Drawing
 - [Wikipedia](https://en.wikipedia.org/wiki/Graph_drawing) - drawing of a graph or network diagram is a pictorial representation of the vertices and edges of a graph.
 - [graphdrawing.org](http://www.graphdrawing.org/index.html) - annual symposia, books, data, open problems and more  
-- [Marks et al](http://www.merl.com/publications/TR2001-49/) - note on history of graph drawing
-- [David Eppstein's](http://www.ics.uci.edu/~eppstein/gina/gdraw.html) - Geometry in Action
+- [Marks et al](https://www.merl.com/publications/TR2001-49/) - note on history of graph drawing
+- [David Eppstein's](https://ics.uci.edu/~eppstein/gina/gdraw.html) - Geometry in Action
 - [Graph Drawing](https://www.amazon.com/Graph-Drawing-Algorithms-Visualization-Graphs/dp/0133016153) - Algorithms for the Visualization of Graphs by *Ioannis G. Tollis, Giuseppe Di Battista, Peter Eades, Roberto Tamassia*.
 - [Graph Drawing Software (Mathematics and Visualization)](https://www.amazon.com/Graph-Drawing-Software-Mathematics-Visualization/dp/3540008810) by M. Junger, Petra Mutzel (Symposium on Graph Drawing 2001, Vienna).
 - [Drawing Graphs](https://www.amazon.com/Drawing-Graphs-Methods-Lecture-Computer/dp/3540420622) - Methods and Models by *Michael Kaufmann, Dorothea Wagner*.
 - [Handbook of Graph Drawing and Visualization](https://www.amazon.com/Handbook-Visualization-Discrete-Mathematics-Applications/dp/1584884126) Roberto Tamassia, ed. 
-- [D3 Graph Theory](https://mrpandey.github.io/d3graphTheory/index.html) - Learn graph theory interactively by *Avinash Pandey*. 
+- [D3 Graph Theory](https://d3gt.com/index.html) - Learn graph theory interactively by *Avinash Pandey*. 
 
 #### Information Visualization
 - [Infovis now](http://vis.computer.org) - Current IEEE Infovis Symposia.
 - [Infovis past](https://www.infovis.org/) - Past IEEE Infovis Symposia.
-- [FlowingData](http://flowingdata.com/) - FlowingData
+- [FlowingData](https://flowingdata.com/) - FlowingData
 - [York U. Gallery of Visualization](http://www.datavis.ca/gallery/index.php) (see also [Statistics and Statistical Graphics Resources](http://www.math.yorku.ca/SCS/StatResource.html)).  
-- [Stanford University course bilbiography](http://graphics.stanford.edu/courses/cs348c-96-fall/resources.html)[Stanford University Data Journalism](http://datajournalism.stanford.edu/)  
+- [Stanford University course bilbiography](https://graphics.stanford.edu/courses/cs348c-96-fall/resources.html)[Stanford University Data Journalism](http://datajournalism.stanford.edu/)  
  
 
 
@@ -228,10 +224,10 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
 - [AJAX viewer](https://ashitani.jp/gv/) written with Rico *T. Ashitani*.
 - [webgraphviz](http://www.webgraphviz.com/) - WebGraphviz is Graphviz in the Browser.
 - [Online Graphviz Generator](https://github.com/noselasd/gvweb) - Simple Online Generator with Golang Server see
-- [GraphvizFiddle](https://stamm-wilbrandt.de/GraphvizFiddle/) - a dual-view Graphviz editor, see [blog](https://www.ibm.com/developerworks/community/blogs/HermannSW/entry/graphvizfiddle?lang=en) *Hermann Stamm-Wilbrandt*.
+- [GraphvizFiddle](https://stamm-wilbrandt.de/GraphvizFiddle/) - a dual-view Graphviz editor *Hermann Stamm-Wilbrandt*.
 - [Canviz](http://www.ryandesign.com/canviz/) - an HTML5/Javascript canvas viewer (beta). *Ryan Schmidt*.
 - [GraphvizOnline](http://dreampuf.github.io/GraphvizOnline/) - Online Editor with Syntax Higlighting.
-- [viz-js](http://viz-js.com/) - Example Gui from the viz.js Library *Mike Daines*.
+- [viz-js](https://viz-js.com/) - Example Gui from the viz.js Library *Mike Daines*.
 - [Edotor.net](https://edotor.net) - Fiddle-like editor with rich features like refactorings, code-fixes and preview by *Niklas Mollenhauer*.
 - [Sketchviz](https://sketchviz.com/) - Interactive editor that renders DOT graphs with a hand-drawn look.
 
@@ -240,18 +236,16 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
 - [Gephi](https://gephi.org/) - The Open Graph Viz Platform *Mathieu Bastian*
 - [IdeaTree](https://www.ideatreelive.com/ideatree/) - Platform for concurrent, shared knowledge mapping
 - [Observable](https://beta.observablehq.com/) - Common Map, Chart & Diagram creation with graphviz support
-- [Bl.ock](https://bl.ocks.org/) - Common Mapp, Chart & Diagram creation with graphviz support
 - [graphistry](https://www.graphistry.com/) - Investigate across event & log systems with the power of visual graph analytics.
 - [KeyLines Toolkit](https://cambridge-intelligence.com/keylines/) - Network Visualization Software with VueJS Component *Cambridge Intelligence* @CambridgeIntel
 
 #### Addons
 - [Graphviz for vscode](https://marketplace.visualstudio.com/items?itemName=Stephanvs.dot) - Graphviz (dot) Syntax Highlight and snippets for Visual Studio Code *Stephanvs*
 - [Graphviz Preview](https://marketplace.visualstudio.com/items?itemName=EFanZh.graphviz-preview) - Inline Preview inside vs code editor *EFanZh*
-- [Eclipse Zest/DOT](http://wiki.eclipse.org/Zest/DOT) - an Eclipse Zest 2.0 component that can be used to render and edit DOT graphs *Fabian Steeg* 
-- [Graphvizzer](https://graphvizzer.objectivetruth.ca/) - Graph instantly in your Slack-Chat channel. [src](https://github.com/ObjectiveTruth/Graphvizzer)
+- [Eclipse Zest/DOT](https://wiki.eclipse.org/Zest/DOT) - an Eclipse Zest 2.0 component that can be used to render and edit DOT graphs *Fabian Steeg* 
+- [Graphvizzer](https://github.com/ObjectiveTruth/Graphvizzer) - Graph instantly in your Slack-Chat channel.
 
 #### .NET / C#
-- [Graphviz4Net](https://archive.codeplex.com/?p=graphviz4net) provides Windows Presentation Foundation (WPF) control that is capable of rendering graph layouts using Graphviz. *Štěpán Šindelář* 
 - [Wigraf](https://github.com/kml/Wigraf) - a Windows graphviz frontend based on WinGraphviz and C# .NET. "Graf" is polish for "graph." *Kamil Lemański* 
 - [PSGraph](https://github.com/KevinMarquette/PSGraph) - A set of utilities for working with Graphviz in Powershell *Kevin Marquette*
 
@@ -261,21 +255,20 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
 
 #### Java
 - [idot](https://code.google.com/archive/p/idot) - Incremental Graphviz viewer (Java ≥ 1.5)
-- [Yoix](https://www.2uwebhosting.com/) - Scripting language implemented in Java with a data visualization module called YDAT that provides interactive display of GraphViz files (use -Txdot -y) *John Mocenigo*.
+- [Yoix](https://github.com/att/yoix) - Scripting language implemented in Java with a data visualization module called YDAT that provides interactive display of GraphViz files (use -Txdot -y) *John Mocenigo*.
 - [TINTFU](https://www.openhub.net/p/tintfu) - Java-based editor for .dot graph files. *Walter Stroebel*.
-- [Graphviz Test Tool](https://sites.google.com/site/kuabus/programming-by-hu/graphviz-test-tool) - Java GUI front-end for Graphviz *Hansuli Anderegg *.
 
 #### Other
-- [prefuse](http://prefuse.org/) - Toolkit *Mikko Vinni*.
-- [KGraphViewer](https://www.kde.org/applications/graphics/kgraphviewer/) - a KDE viewer for layouts generated by Graphviz tools. *Gaël de Chalendar* 
+- [prefuse](https://github.com/prefuse/Prefuse) - Toolkit *Mikko Vinni*.
+- [ZGRViewer](https://zvtm.sourceforge.net/zgrviewer.html) - SVG-based zooming graph viewer for large graphs *Emmanuel Pietriga*.
+- [KGraphViewer](https://apps.kde.org/kgraphviewer/) - a KDE viewer for layouts generated by Graphviz tools. *Gaël de Chalendar* 
 - [Leonhard](https://github.com/glejeune/Leonhard) - Simple viewer/editor for GraphViz, developed with MacRuby. (See the [demo](https://www.youtube.com/watch?v=nyfZVGlErTo&feature=youtu.be).) 
-- [EasyGraphViz](http://wiki.cyze.jp/wiki.cgi/software?page=EasyGraphViz) - Japanese editor for Graphviz. *Nikolaos Kavvadias*
 - [NodeViz](https://code.google.com/archive/p/nodeviz) - PHP framework for mapping relational data to highly styled Graphviz and displaying interactively in web clients *Greg Michalec and Skye Bender-deMoll* 
 - [dottask](https://github.com/mattboehm/dottask) - A todo tracker that utilizes dot/clojurejscript based on viz.js, see [example](http://dottask.mattboehm.rocks/) *Matthew Boehm*.
 
 ### Language Bindings  
 #### Libs for Node / JS / JQuery / D3
-- [viz.js](https://github.com/mdaines/viz.js/) - This project builds Graphviz with Emscripten and provides a simple wrapper for using it in the browser.
+- [viz.js](https://github.com/mdaines/viz-js) - This project builds Graphviz with Emscripten and provides a simple wrapper for using it in the browser.
 - [d3-graphviz](https://github.com/magjac/d3-graphviz) - Renders SVG from graphs described in the DOT language using the Viz.js port of Graphviz and does animated transitions between graphs. *Magnus Jacobsson*
 - [graph-viz-d3-js](https://github.com/mstefaniuk/graph-viz-d3-js) - Bower component graphviz-d3-renderer renders Graphviz source in the browser with d3.js
 - [d3-dot-graph](https://github.com/gmamaladze/d3-dot-graph) - This module provides D3js compatible library to parse and load files in graphviz DOT (.dot) (graph description language) format.
@@ -285,9 +278,9 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
 - [ts-graphviz](https://github.com/ts-graphviz/ts-graphviz) - Simple Graphviz library for TypeScript.
 
 #### Libs for Python
- - [Pydot](https://github.com/erocarrera/pydot) - a python interface to Graphviz (Windows comptible). 
+ - [Pydot](https://github.com/pydot/pydot) - a python interface to Graphviz (Windows comptible). 
  - [Python-Graph](https://github.com/pmatiello/python-graph) - A library for working with graphs in Python. 
- - [PyGraphviz](http://www.lanl.gov/errors/system-notification.php) - a python interface to Graphviz similar to NetworkX. 
+ - [PyGraphviz](https://pygraphviz.github.io/) - a python interface to Graphviz similar to NetworkX. 
  - [mfgraph](https://realmike.org/blog/) - C++ interface with native bindings for python *Michael Föetsch* 
  - [GvGen](https://github.com/stricaud/gvgen) - a python class to generate dot files *Sebastien Tricaud* 
  
@@ -319,17 +312,17 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
 
 #### Libs for C# and .NET
  - [graphviznet](https://code.google.com/archive/p/graphviznet) 
- - [CodePlex QuickGraph](https://archive.codeplex.com/) 
+ - [QuikGraph](https://github.com/KeRNeLith/QuikGraph) - Graph data structures and algorithms for .NET, successor of the CodePlex project QuickGraph. 
 
 
 #### Libs for Perl
 - [Graphviz2](https://metacpan.org/release/GraphViz2) - Perl interface, supports new options *Ron Savage* 
 - [GraphViz2::Marpa](https://metacpan.org/release/GraphViz2-Marpa) - Marpa-based parser for DOT files. *Ron Savage* 
-- [A Perl interface to Graphviz](http://search.cpan.org/~lbrocard/GraphViz-2.02/lib/GraphViz.pm) *Leon Brocard* 
-- [Tk::GraphViz](http://search.cpan.org/~jgs/Tk-GraphViz/) - Perl module for displaying graphs in a perl/TK canvas *Jeremy Slade* 
-- [Graph-ReadWrite](http://search.cpan.org/~neilb/Graph-ReadWrite/) - Module that supports 'dot' syntax graphs *Neil Bowers* 
-- [GraphViz::ISA](http://search.cpan.org/~marcel/GraphViz-ISA-1.100860/lib/GraphViz/ISA.pm) - Graph Perl packages' ISA runtime hierarchies *Marcel Grunauer* 
-- [Graph::Easy](http://search.cpan.org/~tels/Graph-Easy/) Rectilinear graph drawing program compatible with Graphviz and written  
+- [A Perl interface to Graphviz](https://metacpan.org/pod/release/LBROCARD/GraphViz-2.02/lib/GraphViz.pm) *Leon Brocard* 
+- [Tk::GraphViz](https://metacpan.org/release/JGS/Tk-GraphViz-1.01) - Perl module for displaying graphs in a perl/TK canvas *Jeremy Slade* 
+- [Graph-ReadWrite](https://metacpan.org/release/Graph-ReadWrite) - Module that supports 'dot' syntax graphs *Neil Bowers* 
+- [GraphViz::ISA](https://metacpan.org/pod/release/MARCEL/GraphViz-ISA-1.100860/lib/GraphViz/ISA.pm) - Graph Perl packages' ISA runtime hierarchies *Marcel Grunauer* 
+- [Graph::Easy](https://metacpan.org/release/TELS/Graph-Easy-0.64) Rectilinear graph drawing program compatible with Graphviz and written  
  
 #### Libs for PHP
 - [Image_Graphviz](http://pear.php.net/package/Image_GraphViz) - class in PHP by *Sebastian Bergmann* 
@@ -348,13 +341,13 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
 
 ### CMS-Integration 
 #### Confluence/Jira 
-- [Graphviz Diagrams for Confluence](https://marketplace.atlassian.com/plugins/com.atlassian.confluence.extra.graphviz/server/overview) - Generate and display graphs based on Graph Visualization Software (Graphviz) and the DOT language. *Bob Swift*
-- [Graphviz Cloud](https://marketplace.atlassian.com/plugins/com.addteq.graphviz/cloud/overview) - Create and render Graphviz diagrams for Confluence Cloud *Addteq*
+- [Graphviz Diagrams for Confluence](https://marketplace.atlassian.com/apps/257/graphviz-diagrams-for-confluence?tab=overview) - Generate and display graphs based on Graph Visualization Software (Graphviz) and the DOT language. *Bob Swift*
+- [Graphviz Cloud](https://marketplace.atlassian.com/apps/1213263/graphviz-cloud?tab=overview) - Create and render Graphviz diagrams for Confluence Cloud *Addteq*
 - [Digraph Macro](https://bobswift.atlassian.net/wiki/spaces/GVIZ/pages/30703811/Digraph+Macro) - The Digraph Macro creates directed graphs using the Graphviz language. *Bob Swift*
 - [GraphViz/PlantUML](https://avono-support.atlassian.net/wiki/spaces/PUML/overview) - Adding PlantUML Diagram in Confluence-Wiki with DOT-Language *Michael Griffel*
 
 #### Wiki/Blog 
-- [MediaWiki-1](http://search.cpan.org/~tels/mediawiki-graph/) - Extension *Tels*.
+- [MediaWiki-1](https://metacpan.org/release/TELS/mediawiki-graph-0.21) - Extension *Tels*.
 - [MediaWiki-2](https://www.mediawiki.org/wiki/Extension:GraphViz) - Extension *Coffman*.
 - [Drupal](https://www.drupal.org/project/graphviz_filter) - Graphviz filter *Karim Ratib*.
 - [Wordpress Graphviz](https://wordpress.org/plugins/wp-graphviz/) - Plugin for Wordpres, to allow Graphviz images to be easily integrated into a Wordpress page. * - [DeBAAT](https://profiles.wordpress.org/debaat/)*.
@@ -363,9 +356,9 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
 
 ### Docker Images
 - [omerio/graphviz-webapp](https://hub.docker.com/r/omerio/graphviz-webapp/) - Simple Java Web application deployed as a Docker container and run as part of a Kubernetes cluster by *Omer Dawelbeit* on [git](https://github.com/omerio/graphviz-webapp/).
-- [omerio/graphviz-server](https://hub.docker.com/r/omerio/graphviz-server/) - HTTP server for Graphviz dot (ubuntu) by *Omer Dawelbeit*. More in this [blog-post](http://omerio.com/2013/11/03/running-a-graphviz-server-on-google-compute-engine/), src: [git](https://github.com/omerio/graphviz-server).
+- [omerio/graphviz-server](https://hub.docker.com/r/omerio/graphviz-server/) - HTTP server for Graphviz dot (ubuntu) by *Omer Dawelbeit*. More in this [blog-post](https://omerio.com/2013/11/03/running-a-graphviz-server-on-google-compute-engine/), src: [git](https://github.com/omerio/graphviz-server).
 - [epicjhon/docker-php](https://hub.docker.com/r/epicjhon/docker-php/) - PHP images with more tools: Git, Memcached, Phalcon, Zend, pdo_mysql, mysqli, Runkit, Graphviz by *Jhon Eslava* on [git](https://github.com/EpicJhon/docker-php).
-- [citizensadvice/ruby-jq](https://hub.docker.com/r/citizensadvice/ruby-jq/) - Ruby 2.3 with [jq](https://github.com/stedolan/jq) and graphviz on [git](https://github.com/citizensadvice/ruby-jq).
+- [citizensadvice/ruby-jq](https://hub.docker.com/r/citizensadvice/ruby-jq/) - Ruby 2.3 with [jq](https://github.com/jqlang/jq) and graphviz on [git](https://github.com/citizensadvice/ruby-jq).
 - [hamroctopus/graphviz](https://hub.docker.com/r/hamroctopus/graphviz/) - Docker container (ubuntu 14.04.4) providing graphviz-2.38.0 from *Eric Crosson* on [git](https://github.com/EricCrosson/graphviz).
 - [efcasado/graphviz](https://hub.docker.com/r/efcasado/graphviz/) - Alpine Linux based, dockerized Graphviz by *Enrique Fernandez* on [git](https://github.com/efcasado/dockerfile-graphviz).
 - [djmattyg007/graphviz-server](https://hub.docker.com/r/djmattyg007/graphviz-server/) - Graphviz as a Docker Service by *Matthew Gamble* on [git](https://github.com/djmattyg007/graphviz-server).
@@ -389,19 +382,18 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
 - [txt2graph](http://andreas-romeyke.de/txt2graph/txt2graph.html) - visualize the structure and dependencies of a text read from stdin and generates a dot-File for graphviz to stdout *Andreas Romeyke* 
 - [Ontoviz](https://protegewiki.stanford.edu/wiki/OntoViz) - is a plugin for displaying knowledge base diagrams in the- [Protoge](https://protege.stanford.edu/) - system 
 - [Topic extraction using Wikipedia data](http://blog.prashanthellina.com/topic-extraction-using-wikipedia-data.html). 
-- [FcaStone](http://fcastone.sourceforge.net/) Lays out algebraic lattices in the sense of Formal Concept Analysis. Try the [demo](http://www.upriss.org.uk/fca/fcademo.html) or the [lattice visualisations of Roget's Thesaurus](http://www.ketlab.org.uk/roget.html)) *Uta Priss*.
+- [FcaStone](https://fcastone.sourceforge.net/) Lays out algebraic lattices in the sense of Formal Concept Analysis. Try the [demo](https://www.upriss.org.uk/fca/fcademo.html) or the [lattice visualisations of Roget's Thesaurus](https://upriss.github.io/ketlab/roget.html)) *Uta Priss*.
 - [CorpusExplorer](https://notes.jan-oliver-ruediger.de/software/corpusexplorer-overview/) - FOSS for Corpuslinguists & Text-/Data-Mining with GraphViz Export by *Jan Oliver Rüdiger*
 
 #### Network and Web Engineering Tools 
-- [DNSViz](http://dnsviz.net/) - a DNS visualization tool 
+- [DNSViz](https://dnsviz.net/) - a DNS visualization tool 
 - [TraceViz](http://hokstad.com/traceviz-visualizing-traceroute-output-with-graphivz) - Traceroute visualization with sharp-looking SVG styles *Vidar Hokstad* 
-- [afterglow](http://afterglow.sourceforge.net/) is a collection of scripts to generate graphs for Graphviz (and LGL), from various network logs and firewall rulesets *Raffael Marty*
+- [afterglow](https://afterglow.sourceforge.net/) is a collection of scripts to generate graphs for Graphviz (and LGL), from various network logs and firewall rulesets *Raffael Marty*
+- [Pathalizer](https://pathalizer.sourceforge.net/) - Visualizes paths traversed by users through web sites *Arnout Engelen*.
 - [SMART](https://sourceforge.net/projects/safemap/) - passive network flow visualization tool *Cisco's Critical Infrastructure Assurance Group (CIAG) Research team* 
-- [CSO Online](https://www.csoonline.com/article/2122766/malware-cybercrime/what-a-botnet-looks-like.html) - What a Botnet Looks like *David Vorel* 
-- [apache2dot](http://www.chaosreigns.com/code/apache2dot/) - Apache log file visualizer 
-- [sig2dot](http://www.chaosreigns.com/code/sig2dot/) - generates a graph of all of the signature relationships in a GPG/PGP keyring 
-- [Rocketfuel](http://research.cs.washington.edu/networking/rocketfuel/) - ISP mapper [see](http://research.cs.washington.edu/networking/rocketfuel/interactive/) *U. Washington* 
-- [DNS server visualization](http://www.zonecut.net/dns/) - Visual DNS Server.lich
+- [CSO Online](https://www.csoonline.com/article/563821/what-is-a-botnet.html) - What a Botnet Looks like *David Vorel* 
+- [Rocketfuel](https://research.cs.washington.edu/networking/rocketfuel/) - ISP mapper [see](https://research.cs.washington.edu/networking/rocketfuel/interactive/) *U. Washington* 
+- [DNS server visualization](https://www.zonecut.net/dns/) - Visual DNS Server.lich
 - [Visitors, a fast web log analyzer](http://www.hping.org/visitors/) - uses graphviz to display usage patterns showing how users are using your web site. *Salvatore Sanfilippo* 
 - [graph-tool](https://graph-tool.skewed.de/) - an efficient python module for manipulation and statistical analysis of graphs, which includes an interface to GraphViz, via its python bindings. *Tiago de Paula Peixoto* 
 - [dockviz](https://github.com/justone/dockviz/) - Visualizing Docker Data.
@@ -414,28 +406,30 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
  
 #### Programming and Software Engineering Tools 
 ##### UML and Software-Design
+  - [UMLGraph](https://www.spinellis.gr/umlgraph/) - Java tool for the declarative drawing of UML diagrams which generates diagrams using dot *Diomidis Spinellis*.
   - [Compendium-TA](https://www.compendiumdev.co.uk/page.php?title=compendiumta) - an integrated package of modelling tools which uses Graphviz for graph layouts *Alan Richardson* 
   - [AsmL](https://www.microsoft.com/en-us/research/project/asml-abstract-state-machine-language/?from=http%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fprojects%2Fasml%2F) - an executable specification language from Microsoft Research *Yuri Gurevich*, *Margus Veanes*.
-  - [Visustin](http://www.aivosto.com/visustin.html) - Visustin flow chart & uml generator *Aivosto* 
+  - [Visustin](https://www.aivosto.com/visustin.html) - Visustin flow chart & uml generator *Aivosto* 
   - [APIviz](https://code.google.com/archive/p/apiviz) - is a JavaDoc doclet which extends the Java standard doclet. It generates comprehensive UML-like class and package diagrams. 
-  - [PlantUML](http://plantuml.com/) - generates UML diagrams (classes, usecases, activities, components) - using a simple text description language. *Arnaud Roques* 
+  - [PlantUML](https://plantuml.com/) - generates UML diagrams (classes, usecases, activities, components) - using a simple text description language. *Arnaud Roques* 
   - [tags2uml](https://github.com/ruben2020/tags2uml) - Generates UML class diagrams, from source code with go.
-  - [Gravizo](http://www.gravizo.com/) - Simple way of describing graphs and include it easily in your web for free, blog, markdown page, github, and any location where remote images can be showed.
+  - [Gravizo](https://www.gravizo.com/) - Simple way of describing graphs and include it easily in your web for free, blog, markdown page, github, and any location where remote images can be showed.
   - [Umple](https://github.com/umple/umple) - Textual language for modeling and code generation of complete executable systems; generates UML class diagrams, state diagrams and entity-relationship diagrams.
   - [gitk-class-diagram](https://github.com/stefandtw/gitk-class-diagram/) - Class diagrams based on commit diffs.
 
 ##### Documentation
   - [pointillism.io](https://pointillism.io) - Render your checked-in DOT files straight from your git repos. Supports README.md, wiki, and Confluence documentation.
-  - [doxygen](http://www.stack.nl/~dimitri/doxygen/) - Uses graphviz to produce class hierarchies and other diagrams directly from source code *Dimitri van Heesch* 
-  - [IsaViz](http://www.w3.org/2001/11/IsaViz/) - A Visual Authoring Tool for RDF *Emmanuel Pietriga* 
+  - [doxygen](https://www.doxygen.nl/) - Uses graphviz to produce class hierarchies and other diagrams directly from source code *Dimitri van Heesch* 
+  - [IsaViz](https://www.w3.org/2001/11/IsaViz/) - A Visual Authoring Tool for RDF *Emmanuel Pietriga* 
   - [Symfony application-map plugin](https://symfony.com/legacy) - an easy-to-use documentation tool for the symfony framework community. *Tomasz Ducin* 
   - [godoc](https://github.com/golang/gddo) - The GoDoc-Project uses graphviz to show the graph of imported packages (see footer of package page on [godoc.org](https://godoc.org/)).
 
 ##### Call Graphs
+  - [KCachegrind](https://kcachegrind.github.io/html/Home.html) - Call graph viewer for profiles from Callgrind and others *Jörg Schillin* and *Josef Weidendorfer*.
   - [javashot](https://code.google.com/archive/p/javashot) - captures the dynamic execution flow of a Java programa. The traces can be viewed using Graphviz.
   - [CodeViz](https://github.com/petersenna/codeviz) - a call graph generation utility for C/C++ that assumes dot for its back end *Mel Gorman*.
-  - [Python call graphs](http://pycallgraph.slowchop.com/en/master/) - Python Call Graph Visualisation.
-  - [go-callvis](https://github.com/TrueFurby/go-callvis) - Visualize call graph of your Go program.
+  - [Python call graphs](https://pycallgraph.readthedocs.io/en/master/) - Python Call Graph Visualisation.
+  - [go-callvis](https://github.com/ondrajz/go-callvis) - Visualize call graph of your Go program.
 
 ##### Dependency
   - [LJV.java](https://www.cs.auckland.ac.nz/~j-hamer/LJV.html) - (Lightweight Java Visualizer) - is tool for visualizing Java data structures with Graphviz. It has been used to good effect in CS1 and CS2-level data structures courses. *John Hammer* 
@@ -446,10 +440,11 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
   - [graph.generator](https://plugins.gradle.org/plugin/com.vanniktech.dependency.graph.generator) - Gradle plugin that generates dependency graphs from your project. *Niklas Baudy*
 
 ##### Schema & Datastructure
+  - [SQL Fairy](https://sqlfairy.sourceforge.net/) - Perl modules that manipulate structured data definitions, including visualizations of schemas as Graphviz ER diagrams *Szilárd Vajda*.
+  - [SchemaSpy](https://schemaspy.org/) - Analyzes and displays metadata for any database via JDBC, letting you click through a hierarchy of tables *John Currier*.
   - [Merisedot](http://oss.phear.org/merisedot/) - a tool to generate MCD Entity/Relation graphics of Merise. (Seulement en Français).
   - [Reverse Snowflake Joins](https://sourceforge.net/projects/revj/files/) - is a tool that parses SQL Select statements and generates a diagram. 
   - [myDBR](httP://www.myDBR.com) - is web-based reporting system for relational databases using Graphviz as one of its charting modules. 
-  - [Erviz](http://slopjong.de/2011/02/26/whats-erviz/) - an entity-relationship diagram generator that converts plain text files to DOT-formatted graphical files for Graphviz. *Mitsuru Kono* 
   - [GraphQLviz](https://github.com/Macroz/GraphQLviz) - GraphQLviz marries GraphQL (schemas) with Graphviz.
   - [memviz](https://github.com/bradleyjkemp/memviz) - Visualize your data structures using graphviz 
   - [sqliterd](https://github.com/gwenn/sqliterd) - Tool to create a Graphviz dot file from SQLite database schema written in go.
@@ -458,24 +453,23 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
 ##### Theoretical Computer Science
   - [Ragel](http://www.colm.net/open-source/ragel/) - (think "lex") - compiles executable finite state machines from regular languages and can generate diagrams of the state machines in DOT format. 
   - [Maria](http://www.tcs.hut.fi/Software/maria/index.en.html) - Modular Reachability Analyzer - a reachability analyzer for concurrent systems that uses Algebraic System Nets as its modelling formalism *Marko Mäkelä* 
-  - [Finite State Machine web visualization](http://www.let.rug.nl/vannoord/Fsa/) - interactively accepts input from a form *Gertjan van Noord* 
+  - [Finite State Machine web visualization](https://www.let.rug.nl/vannoord/Fsa/) - interactively accepts input from a form *Gertjan van Noord* 
   - [scxml2dot](https://code.google.com/archive/p/scxml2dot) - a very simple conversion function in perl to plot a finite state machine written in scxml using the graphviz tools. *Fabrizio Morbini* 
 
 ##### Others
   - [TheHat workflow engine](https://github.com/svdasein/thehat) - Shows workflows in auto-refreshing webpages *Dave Parker* 
-  - [anifsm](http://fmt.cs.utwente.nl/tools/torx/anifsm.1.html) - animates graphs in dot format via tcldot (part of the- [TorX](http://fmt.cs.utwente.nl/tools/torxviz/) - software visualization suite) - *Alex Belinfante and TorX consortium* 
   - [gradle-graphviz-plugin](https://github.com/jeysal/gradle-graphviz-plugin) - A Gradle plugin to make builds using Graphviz portable.
   - [YaccViso](http://www.lo-res.org/~aaron/yaccviso/) - YACC visualization tool 
 
 #### Bioinformatics and Cheminformatics
 - [HasseManager](https://github.com/peter-lind/hasse-manager/tree/master/HasseManager) - for visualizing relations between chemical structures used in fragment-based drug discovery, as described in the- [Journal of Chemical Information and Modelling](http://pubs.acs.org/doi/abs/10.1021/ci4004464) - *Peter Lind* 
-- [R-Graphviz](http://www.bioconductor.org/packages/release/bioc/html/Rgraphviz.html) - ([guide](http://www.bioconductor.org/packages/release/bioc/vignettes/Rgraphviz/inst/doc/newRgraphvizInterface.pdf)) - from the Bio-Conductor project integrates graphs and statistical models. *Robert Gentleman, Jeff Gentry and the R team* 
+- [R-Graphviz](https://www.bioconductor.org/packages/release/bioc/html/Rgraphviz.html) - ([guide](https://www.bioconductor.org/packages/release/bioc/vignettes/Rgraphviz/inst/doc/newRgraphvizInterface.pdf)) - from the Bio-Conductor project integrates graphs and statistical models. *Robert Gentleman, Jeff Gentry and the R team* 
  
 #### Document preparation 
 - [dot2tex](https://dot2tex.readthedocs.io/en/latest/) - LaTeX-friendly converter from Graphviz (xdot) - to converting xdot PSTricks or PGF/TikZ commands, with support for LaTeX labels and arrows. *Kjell Magne Fauske*.
 - [graphviz mode for emacs](http://ppareit.github.io/graphviz-dot-mode/) - Emacs Solution 
-- [Ladot](http://brighten.bigw.org/projects/ladot/) - scripts for including LaTeX in your Graphviz files *Brighten Godfrey* 
-- [TeXmacs](http://www.texmacs.org/tmweb/home/welcome.en.html) - a scientific text editor, inspired by TeX and GNU Emacs, has a Graphviz interface *Joris van der Hoeven* 
+- [Ladot](https://brighten.bigw.org/projects/ladot/) - scripts for including LaTeX in your Graphviz files *Brighten Godfrey* 
+- [TeXmacs](https://www.texmacs.org/tmweb/home/welcome.en.html) - a scientific text editor, inspired by TeX and GNU Emacs, has a Graphviz interface *Joris van der Hoeven* 
 - [Mac OmniGraffle](https://www.omnigroup.com/omnigraffle/) - *Omni Group* 
 - [GraphVizio](http://www.calvert.ch/graphvizio/) - is an addin for Visio to lay out diagrams using Graphviz (also see- [blog post](http://www.calvert.ch/maurice/2010/05/11/graphvizio-a-graphviz-addin-for-visio/)). *Maurice Calvert* 
 - [graphviz2drawio](https://github.com/hbmartin/graphviz2drawio) - Convert graphviz to draw.io (mxGraph) format *Harold Martin* 
@@ -490,10 +484,9 @@ You're welcome to add new stuff or report glitches. See [contributing.md](contri
 #### Packages
 - [libraries.io](https://libraries.io/search?q=graphviz) - Meta Package Search
 - [npm packages](https://www.npmjs.com/browse/keyword/graphviz) - npm packages.
-- [CPAN](http://search.cpan.org/search?query=graphviz&mode=all) - The ultimative PERL Source.
+- [CPAN](https://metacpan.org/search?q=graphviz) - The ultimative PERL Source.
 - [RPM Find](http://fr2.rpmfind.net/linux/rpm2html/search.php?query=graphviz&submit=Search+...&system=&arch=) - many distros and architectures.
-- [Go Search](http://go-search.org/search?q=graphviz) - Searching in over 700k Golang Files and Packages.
-- [GoDoc](https://godoc.org/?q=graphviz) - Query through all the Go Package Documentation.
+- [GoDoc](https://pkg.go.dev/search?q=graphviz) - Query through all the Go Package Documentation.
 - [Maven Central](https://search.maven.org/#search%7Cga%7C1%7Cgraphviz) - Find the most actual Jar-Files.
 
 #### More to find

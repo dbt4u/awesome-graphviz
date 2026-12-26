@@ -10,9 +10,7 @@ Find here broken links or changed targets which needs further investigation to b
 #### Programming and Software Engineering Tools
 ##### UML and Software-Design
   - [ADR](http://www.albertolluch.com/research/adr) - is a system for formal software design by means of graphical methods. *Alberto Lluch Lafuente* 
-  - [UMLGraph](http://www.umlgraph.org/) - a Java tool for the Declarative Drawing of UML diagrams which generates diagrams using dot *Diomidis Spinellis* (Diomidis also contributed code for a richer set of arrow heads for dot, which he claims were really part of a stealthy plot to have Graphviz taken over by the UML community. :-) -   
 ##### Call Graphs
-  - [Callgrind](http://kcachegrind.sourceforge.net/cgi-bin/show.cgi) - makes callgraphs *Jörg Schillin* and *Josef Weidendorfer* 
 ##### Documentation
 - [RDOC](http://rdoc.sourceforge.net) - Ruby documentation *Dave Thomas* 
 ##### Schema & Datastructure
@@ -25,16 +23,11 @@ Find here broken links or changed targets which needs further investigation to b
 #### Network and Web Engineering Tools 
 - [Visualize your firewall](http://jekor.com/gressgraph/) - uses graphviz to produce a graph of your iptables ruleset. *Chris Forno* 
 - [PHP+Graphviz tool](http://www.webhostingtalk.com) - that makes a sitemap of a web site dynamically *Laszlo Szathmary* 
-- [Pathalizer](http://pathalizer.sourceforge.net/) - visualizes paths traversed by users through web sites *Arnout Engelen* 
 - [netmap](http://netmap.sourceforge.net/) - draws the route connecting you with the Internet 
-- [afterglow](http://afterglow.sourceforge.net/) - is a collection of scripts to generate graphs for Graphviz (and LGL) - from various network logs and firewall rulesets *Raffael Marty* (see also- [tenshi](http://inversepath.com/tenshi.html) - for logfile filtering) - 
 #### AI and Language Tools 
 - [DAWG CREATOR](http://www.webhostingtalk.com) - a C++ class for creating a prefix tree representation of a given lexicon. 
-- [FcaStone](http://fcastone.sourceforge.net/) - lays out algebraic lattices in the sense of Formal Concept Analysis. (Try the- [demo](http://www.upriss.org.uk/fca/fcademo.html) - or the- [lattice visualisations of Roget's Thesaurus](http://www.ketlab.org.uk/roget.html)). *Uta Priss* 
 - [CanooNet](http://www.canoo.net/services/WordformationDictionary/Controller) - , a German word formation dictionary. (Try- [_Blockflöte_](http://www.canoo.net/services/WordformationDictionary/Controller?asp=1&input=blockfl%F6te&features=%28Cat+N%29%28Gender+F%29&lang=de&country=CH&lookup=caseInSensitive),- [_Hochschule_](http://www.canoo.net/services/WordformationDictionary/Controller?asp=1&input=hochschule&features=%28Cat+N%29%28Gender+F%29&lang=de&country=CH&lookup=caseInSensitive) or [_Massanzug_](http://www.canoo.net/services/WordformationDictionary/Controller?asp=1&input=massanzug&features=%28Cat+N%29%28Gender+M%29&lang=de&country=CH&lookup=caseInSensitive) in the entry field).
 #### Transform data sources and formats into Graphviz. 
-- [SQL Fairy](http://sqlfairy.sourceforge.net/) - a group of Perl modules that manipulate structure data definitions (mostly database schemas) - in interesting ways, such as visualizations of schemas (pseudo-ER diagrams Graphviz or GD) - *Szilárd Vajda* 
-- [SchemaSpy](http://schemaspy.sourceforge.net/) - analyzes and displays metadata for any database via JDBC, letting you click through a hierarchy of tables *John Currier* 
 - [SqlPP](https://www.codeproject.com/Articles/4603/A-scripted-SQL-query-generation-framework-with-IDE) - a scripted SQL query generation framework that generates graphviz 
 #### Social Networking and Collaborative Work 
 - [Proximity Subgraphs](http://www.research.att.com/people/Volinsky_Christopher_T/custom_index.html) - visualize communities in the Internet Movie Database 
@@ -86,7 +79,6 @@ Find here broken links or changed targets which needs further investigation to b
 - [GraphSpe](http://www.graphspe.com/#/Home) - includes a converter for Microsoft Silverlight Xaml (SVG based) *Ceyhun Ciper* 
 #### Others
 - [xdot.py](https://sourceforge.net/projects/freshmeat/) - an interactive viewer for graphs. *Jose Fonseca* 
-- [ZGRViewer](http://zvtm.sourceforge.net/zgrviewer.html) - an SVG-based zooming graph viewer for large graphs *Emmanuel Pietriga* 
 
 2025-03-11:
 - [ArgoUML Graphviz](http://argouml-graphviz.tigris.org/) - Automatically repositioning all visual elements from UML diagrams that are stored in XMI. These can be exported with DOT to PDF, SVG, PNG, etc. This XLST runs independently of ArgoUML. *Pander* 
@@ -116,10 +108,17 @@ http://map.efnet.net/
 - [DMOZ Graph Drawing](https://dmoztools.net/Science/Math/Combinatorics/Software/Graph_Drawing/) - DMOZ Category Science > Math > Combinatorics > Software > Graph Drawing 
 - [DMOZ Graph Theory](https://dmoztools.net/Science/Math/Combinatorics/Graph_Theory/) - Science > Math > Combinatorics > Graph Theory 
 
-
-
-
-
+2026-12-26:
+- [apache2dot](http://www.chaosreigns.com/code/apache2dot/) - Apache log file visualizer
+- [sig2dot](http://www.chaosreigns.com/code/sig2dot/) - generates a graph of all of the signature relationships in a GPG/PGP keyring
+- [EasyGraphViz](http://wiki.cyze.jp/wiki.cgi/software?page=EasyGraphViz) - Japanese editor for Graphviz. *Nikolaos Kavvadias*
+- [Go Search](http://go-search.org/search?q=graphviz) - Searching in over 700k Golang Files and Packages.
+- [Graphviz4Net](https://archive.codeplex.com/?p=graphviz4net) provides Windows Presentation Foundation (WPF) control that is capable of rendering graph layouts using Graphviz. *Štěpán Šindelář*
+- [Bl.ock](https://bl.ocks.org/) - Common Mapp, Chart & Diagram creation with graphviz support
+- [Erviz](http://slopjong.de/2011/02/26/whats-erviz/) - an entity-relationship diagram generator that converts plain text files to DOT-formatted graphical files for Graphviz. *Mitsuru Kono*
+- [Graphviz Test Tool](https://sites.google.com/site/kuabus/programming-by-hu/graphviz-test-tool) - Java GUI front-end for Graphviz *Hansuli Anderegg *.
+- [anifsm](http://fmt.cs.utwente.nl/tools/torx/anifsm.1.html) - animates graphs in dot format via tcldot (part of the- [TorX](http://fmt.cs.utwente.nl/tools/torxviz/) - software visualization suite) - *Alex Belinfante and TorX consortium*
+- [GraphvizFiddle blog post](https://www.ibm.com/developerworks/community/blogs/HermannSW/entry/graphvizfiddle?lang=en) - Background on GraphvizFiddle *Hermann Stamm-Wilbrandt*.
 
 
 <!-- 
